@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gridview</title>
+    <link rel="stylesheet" href="../CSS/style-1.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../CSS/style-2.css">
+    <link rel="stylesheet" href="../CSS/style-3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="brand-logo"></div>
+            <div class="search-form">
+                <input type="search" placeholder="search">
+                <select id="category" name="category">
+                    <option>All categories</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Fashion">Fashion</option>
+                    <option value="Beauty">Beauty</option>
+                    <option value="Home Decor">Home Decor</option>
+                </select>
+                <button type="button">Search</button>
+            </div>
+            <div class="actions">
+                <ul>
+                    <li>
+                        <a href="#">
+                            <div class="icon profile"></div>
+                            <span>Profile</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <div class="icon message"></div>
+                            <span>Message</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <div class="icon orders"></div>
+                            <span>Orders</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <div class="icon cart"></div>
+                            <span>Cart</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </header>
+    <nav class="navbar">
+        <div class="nav-list">
+            <span><i class="fa-solid fa-bars"></i></span>
+            <a href="#">All categories</a>
+            <a href="#">Hot Offers</a>
+            <a href="#">Gift Boxes</a>
+            <a href="#">Projects</a>
+            <a href="#">Menu Item</a>
+            <div class="icon-menu">
+                <i class="fa-solid fa-angle-down" id="menuicon"></i>
+                <ul id="categories" class="hidden">
+                    <li>Electronics</li>
+                    <li>Skin Care</li>
+                    <li>Home Decor</li>
+                </ul>
+            </div>
+        </div>
+        <div class="payment">
+            <span>English, USD</span>
+            <i class="fa-solid fa-angle-down"></i>
+        </div>
+        <div class="ship-to">
+
+            <span>Ship to</span>
+            <img src="../images-assests/assets/assets/Layout1/Image/flags/DE@2x.png">
+            <i class="fa-solid fa-angle-down"></i>
+
+        </div>
+    </nav>
+    <nav class="breadcrumb-nav">
+        <ul class="breadcrumb">
+            <li><a href="#">Home</a>
+                <i class="fa-solid fa-chevron-right"></i>
+            </li>
+
+            <li><a href="#">Clothings</a>
+                <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li><a href="#">Mens Wear</a>
+                <i class="fa-solid fa-chevron-right"></i>
+            </li>
+            <li><a href="#">Summer Clothing</a>
+                <!-- <i class="fa-solid fa-chevron-right"></i> -->
+            </li>
+        </ul>
+    </nav>
+
+    <main class="gridview-main">
+        <section class="sidebar">
+            <div class="sidebar-item1">
+                <div class="heading">
+                    <h6>Category</h6>
+                    <i class="fa-solid fa-chevron-up"></i>
+                </div>
+                <ul>
+                    <li><a href="#">Mobile accessory</a></li>
+                    <li><a href="#">Electronics</a></li>
+                    <li><a href="#">Smartphones </a></li>
+                    <li><a href="#">Modern tech</a></li>
+                    <li><a href="#">See all</a></li>
+                </ul>
+            </div>
+            <div class="sidebar-item2">
+                <div class="heading">
+                    <h6>Brands</h6>
+                    <i class="fa-solid fa-chevron-up"></i>
+                </div>
+                <div class="checkbox">
+                    <label><input type="checkbox">
+                        Samsung</label>
+                    <label><input type="checkbox">
+                        Apple</label>
+                    <label><input type="checkbox">
+                        Huawei</label>
+                    <label><input type="checkbox">
+                        Pocco</label>
+                    <label><input type="checkbox">
+                        Lenova</label>
+                    <a href="#">see all</a>
+                </div>
+            </div>
+            <div class="sidebar-item3">
+                <div class="heading">
+                    <h6>Features</h6>
+                    <i class="fa-solid fa-chevron-up"></i>
+                </div>
+                <div class="checkbox">
+                    <label><input type="checkbox">
+                        Metallic</label>
+                    <label><input type="checkbox">
+                        Plastic Cover</label>
+                    <label><input type="checkbox">
+                        8GB Ram</label>
+                    <label><input type="checkbox">
+                        Super Power</label>
+                    <label><input type="checkbox">
+                        Large Memory</label>
+                    <a href="#">see all</a>
+                </div>
+            </div>
+            <div class="sidebar-item4">
+                <div class="heading">
+                    <h6>Price range</h6>
+                    <i class="fa-solid fa-chevron-up"></i>
+                </div>
+                <div class="price-input">
+                    <div class="slider">
+                        <div class="progress"></div>
+                    </div>
+                    <div class="range-input">
+                        <input type="range" class="range-min" min="0" max="10000" value="2500">
+                        <input type="range" class="range-max" min="0" max="10000" value="7500">
+                    </div>
+                    <div class="field">
+                        <span class="input-min">Min</span>
+                        <input type="number" class="input-min" value="2500">
+                    </div>
+                    <div class="field">
+                        <span class="">Max</span>
+                        <input type=" number" class="input-max" value="7500">
+                    </div>
+
+                    <button>Apply</button>
+                </div>
+            </div>
+            <div class="sidebar-item5">
+                <div class="heading">
+                    <h6>Condition</h6>
+                    <i class="fa-solid fa-chevron-up"></i>
+                </div>
+                <div class="radio-buttons">
+                    <label><input type="radio" name="Condition" value="Any">Any</label>
+                    <label><input type="radio" name="Condition" value="Refurbished">Refurbished</label>
+                    <label><input type="radio" name="Condition" value="new">Brand new</label>
+                    <label><input type="radio" name="Condition" value="old">Old items</label>
+                </div>
+            </div>
+            <div class="sidebar-item6">
+                <div class="heading">
+                    <h6>Rating</h6>
+                    <i class="fa-solid fa-chevron-up"></i>
+                </div>
+                <div class="rating-block">
+                    <div class="rating-star">
+                        <div class="rating-check">
+                            <input type="checkbox" name="rating" id="star5">
+                        </div>
+                        <div class="rating">
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star5">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star4">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star3">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star2">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star1">★</label>
+                        </div>
+                    </div>
+                    <div class="rating-star">
+                        <div class="rating-check">
+                            <input type="checkbox" name="rating" id="star5">
+                        </div>
+                        <div class="rating">
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star5">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star4">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star3">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star2">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star1">★</label>
+                        </div>
+                    </div>
+                    <div class="rating-star">
+                        <div class="rating-check">
+                            <input type="checkbox" name="rating" id="star5">
+                        </div>
+                        <div class="rating">
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star5">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star4">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star3">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star2">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star1">★</label>
+                        </div>
+                    </div>
+                    <div class="rating-star">
+                        <div class="rating-check">
+                            <input type="checkbox" name="rating" id="star5">
+                        </div>
+                        <div class="rating">
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star5">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star4">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star3">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star2">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star1">★</label>
+                        </div>
+                    </div>
+                    <div class="rating-star">
+                        <div class="rating-check">
+                            <input type="checkbox" name="rating" id="star5">
+                        </div>
+                        <div class="rating">
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star5">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star4">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star3">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star2">★</label>
+                            <input type="radio" name="rating" id="star5">
+                            <label for="star1">★</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="content-top">
+            <div class="text">
+                <p>12,911 items in <span>Mobile accessory</span></p>
+            </div>
+            <div class="form-area">
+                <div class="content-top-check">
+                    <input type="checkbox" checked> <span>Verified only</span>
+                </div>
+                <div class="content-top-selectbox">
+                    <select>
+                        <option>Features</option>
+                        <option> Metallic</option>
+                        <option>Plastic Cover</option>
+                        <option> 8GB Ram</option>
+                        <option value="">Super Power</option>
+                        <option value="">Large Memory</option>
+                    </select>
+                </div>
+                <div class="btn-group">
+                    <i id="gridBtn" class="fa-solid fa-table-cells-large"></i>
+                    <i id="listBtn" class="fa-solid fa-list"></i>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid-content">
+            <div class="grid-product-card">
+                <div class="tech-img1">
+                </div>
+                <div class="grid-product-details">
+                    <div class="grid-block">
+                        <div class="grid-product-price">
+                            <h4>$998.00</h4>
+                            <p>$1128.00</p>
+                        </div>
+                        <div class="grid-product-properties">
+                            <div class="rating">
+
+                            </div>
+                            <p>7.5</p>
+                            <p>.</p>
+                            <p>154 orders</p>
+                            <p>.</p>
+                            <p>Free Shipping</p>
+                        </div>
+                        <div class="grid-description">
+                            <p>GoPro HERO6 4K Action Camera - Black</p>
+                        </div>
+                    </div>
+                    <div class="title">
+                        <i class="fa fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-product-card">
+                <div class="tech-img1">
+                </div>
+                <div class="grid-product-details">
+                    <div class="grid-block">
+                        <div class="grid-product-price">
+                            <h4>$998.00</h4>
+                            <p>$1128.00</p>
+                        </div>
+                        <div class="grid-product-properties">
+                            <div class="rating"></div>
+                            <p>7.5</p>
+                            <p>.</p>
+                            <p>154 orders</p>
+                            <p>.</p>
+                            <p>Free Shipping</p>
+                        </div>
+                        <div class="grid-description">
+                            <p>GoPro HERO6 4K Action Camera - Black</p>
+                        </div>
+                    </div>
+                    <div class="title">
+                        <i class="fa fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-product-card">
+                <div class="tech-img1">
+                </div>
+                <div class="grid-product-details">
+                    <div class="grid-block">
+                        <div class="grid-product-price">
+                            <h4>$998.00</h4>
+                            <p>$1128.00</p>
+                        </div>
+                        <div class="grid-product-properties">
+                            <div class="rating">
+
+                            </div>
+                            <p>7.5</p>
+                            <p>.</p>
+                            <p>154 orders</p>
+                            <p>.</p>
+                            <p>Free Shipping</p>
+                        </div>
+                        <div class="grid-description">
+                            <p>GoPro HERO6 4K Action Camera - Black</p>
+                        </div>
+                    </div>
+                    <div class="title">
+                        <i class="fa fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-product-card">
+                <div class="tech-img1">
+                </div>
+                <div class="grid-product-details">
+                    <div class="grid-block">
+                        <div class="grid-product-price">
+                            <h4>$998.00</h4>
+                            <p>$1128.00</p>
+                        </div>
+                        <div class="grid-product-properties">
+                            <div class="rating"></div>
+                            <p>7.5</p>
+                            <p>.</p>
+                            <p>154 orders</p>
+                            <p>.</p>
+                            <p>Free Shipping</p>
+                        </div>
+                        <div class="grid-description">
+                            <p>GoPro HERO6 4K Action Camera - Black</p>
+                        </div>
+                    </div>
+                    <div class="title">
+                        <i class="fa fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-product-card">
+                <div class="tech-img1">
+                </div>
+                <div class="grid-product-details">
+                    <div class="grid-block">
+                        <div class="grid-product-price">
+                            <h4>$998.00</h4>
+                            <p>$1128.00</p>
+                        </div>
+                        <div class="grid-product-properties">
+                            <div class="rating"></div>
+                            <p>7.5</p>
+                            <p>.</p>
+                            <p>154 orders</p>
+                            <p>.</p>
+                            <p>Free Shipping</p>
+                        </div>
+                        <div class="grid-description">
+                            <p>GoPro HERO6 4K Action Camera - Black</p>
+                        </div>
+                    </div>
+                    <div class="title">
+                        <i class="fa fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-product-card">
+                <div class="tech-img1">
+                </div>
+                <div class="grid-product-details">
+                    <div class="grid-block">
+                        <div class="grid-product-price">
+                            <h4>$998.00</h4>
+                            <p>$1128.00</p>
+                        </div>
+                        <div class="grid-product-properties">
+                            <div class="rating"></div>
+                            <p>7.5</p>
+                            <p>.</p>
+                            <p>154 orders</p>
+                            <p>.</p>
+                            <p>Free Shipping</p>
+                        </div>
+                        <div class="grid-description">
+                            <p>GoPro HERO6 4K Action Camera - Black</p>
+                        </div>
+                    </div>
+                    <div class="title">
+                        <i class="fa fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-product-card">
+                <div class="tech-img1">
+                </div>
+                <div class="grid-product-details">
+                    <div class="grid-block">
+                        <div class="grid-product-price">
+                            <h4>$998.00</h4>
+                            <p>$1128.00</p>
+                        </div>
+                        <div class="grid-product-properties">
+                            <div class="rating"></div>
+                            <p>7.5</p>
+                            <p>.</p>
+                            <p>154 orders</p>
+                            <p>.</p>
+                            <p>Free Shipping</p>
+                        </div>
+                        <div class="grid-description">
+                            <p>GoPro HERO6 4K Action Camera - Black</p>
+                        </div>
+                    </div>
+                    <div class="title">
+                        <i class="fa fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-product-card">
+                <div class="tech-img1">
+                </div>
+                <div class="grid-product-details">
+                    <div class="grid-block">
+                        <div class="grid-product-price">
+                            <h4>$998.00</h4>
+                            <p>$1128.00</p>
+                        </div>
+                        <div class="grid-product-properties">
+                            <div class="rating"></div>
+                            <p>7.5</p>
+                            <p>.</p>
+                            <p>154 orders</p>
+                            <p>.</p>
+                            <p>Free Shipping</p>
+                        </div>
+                        <div class="grid-description">
+                            <p>GoPro HERO6 4K Action Camera - Black</p>
+                        </div>
+                    </div>
+                    <div class="title">
+                        <i class="fa fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-product-card">
+                <div class="tech-img1">
+                </div>
+                <div class="grid-product-details">
+                    <div class="grid-block">
+                        <div class="grid-product-price">
+                            <h4>$998.00</h4>
+                            <p>$1128.00</p>
+                        </div>
+                        <div class="grid-product-properties">
+                            <div class="rating"></div>
+                            <p>7.5</p>
+                            <p>.</p>
+                            <p>154 orders</p>
+                            <p>.</p>
+                            <p>Free Shipping</p>
+                        </div>
+                        <div class="grid-description">
+                            <p>GoPro HERO6 4K Action Camera - Black</p>
+                        </div>
+                    </div>
+                    <div class="title">
+                        <i class="fa fa-heart"></i>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section class="expand">
+            <div class="selectbox-expand">
+                <select>
+                    <option>Show to</option>
+                    <option>Show to</option>
+                    <option>Show to</option>
+                    <option>Show to</option>
+                </select>
+
+            </div>
+            <div class="number-expand grid-expand">
+                <button><i class="fa-solid fa-chevron-left"></i></button>
+                <button>1</button>
+                <button>2</button>
+                <button>3</button>
+                <button><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+    </main>
+
+
+    <section class="newsletter">
+        <div class="newsletter-block">
+            <div class="newsletter-text">
+                <h4>Subscribe on our newsletter</h4>
+                <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+            </div>
+            <div class="newsletter-form">
+                <input type="email" class="email" placeholder="Email">
+                <button>Subscribe</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="brand-logo"></div>
+                <p>Best information about the company goes here but now lorem ipsum is.</p>
+                <div class="social-icons">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-linkedin-in"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="footer-column-block">
+                <div class="footer-column">
+                    <h4>About</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Find store</a>
+                    <a href="#">Categories</a>
+                    <a href="#">Blogs</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Partnership</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Find store</a>
+                    <a href="#">Categories</a>
+                    <a href="#">Blogs</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Information</h4>
+                    <a href="#">Help Center</a>
+                    <a href="#">Money Refund</a>
+                    <a href="#">Shipping</a>
+                    <a href="#">Contact us</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>For users</h4>
+                    <a href="#">Login</a>
+                    <a href="#">Register</a>
+                    <a href="#">Settings</a>
+                    <a href="#">My Orders</a>
+                </div>
+                <div class="footer-column app-section">
+                    <h4>Get app</h4>
+                    <img src="../images-assests/app-store.png" class="app-btn">
+                    <img src="../images-assests/google-play.png" class="app-btn">
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2023 Ecommerce.</p>
+
+            <div class="language">
+                <img src="../images-assests/assets/assets/Layout1/Image/flags/US@2x.png">
+                <span>English</span>
+                <span class="arrow"><span class="arrow"><i class="fa-solid fa-angle-up"></i></span></span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</body>
+<script>
+    const filters = [
+        "Samsung",
+        "Apple",
+        "Poco",
+        "Metallic",
+        "4 star",
+        "3 star"
+    ];
+
+    const container = document.getElementById("active-filters");
+
+    filters.forEach(filter => {
+        const chip = document.createElement("div");
+        chip.className = "filter-chip";
+
+        chip.innerHTML = `
+        <span>${filter}</span>
+        <button onclick="removeFilter(this)">×</button>
+  `;
+
+        container.appendChild(chip);
+    });
+
+    // Clear all filter button
+    const clearBtn = document.createElement("span");
+    clearBtn.className = "clear-filter";
+    clearBtn.textContent = "Clear all filter";
+    clearBtn.onclick = () => container.innerHTML = "";
+    container.appendChild(clearBtn);
+
+    function removeFilter(btn) {
+        btn.parentElement.remove();
+    }
+</script>
+
+
+</html>
